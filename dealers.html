@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="全球经销商网络 - 上海川口机械有限公司">
+    <!-- hreflang标签用于多语言SEO -->
+    <link rel="alternate" hreflang="zh" href="https://www.example.com/dealers.html" />
+    <link rel="alternate" hreflang="en" href="https://www.example.com/dealers_en.html" />
+    <title>全球经销商网络 - 上海川口机械有限公司</title>
+    <style>
+        /* 基础样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* 顶部栏样式 */
+        .header {
+            background-color: rgb(0, 105, 148); /* 海蓝色 */
+            padding: 15px 0;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            height: 50px;
+            /* 根据实际logo调整尺寸 */
+        }
+
+        .language-selector select {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        /* 导航菜单样式 */
+        .navigation {
+            background-color: #f8f8f8;
+            border-bottom: 2px solid rgb(0, 105, 148);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin: 0;
+        }
+
+        .nav-menu a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            background-color: rgb(0, 105, 148);
+            color: white;
+        }
+
+        /* 经销商内容样式 */
+        .dealers-content {
+            padding: 40px 0;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .page-header h1 {
+            color: rgb(0, 105, 148);
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .page-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* 经销商地图区域 */
+        .world-map {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .world-map img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .map-caption {
+            margin-top: 15px;
+            font-style: italic;
+            color: #666;
+        }
+
+        /* 经销商区域样式 */
+        .region-section {
+            margin-bottom: 40px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .region-header {
+            background-color: rgb(0, 105, 148);
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .region-icon {
+            font-size: 1.5rem;
+            margin-right: 10px;
+        }
+
+        .region-title {
+            font-size: 1.5rem;
+        }
+
+        .dealer-list {
+            padding: 20px;
+        }
+
+        .dealer-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .dealer-item:last-child {
+            border-bottom: none;
+        }
+
+        .country {
+            font-weight: bold;
+            color: rgb(0, 105, 148);
+            width: 120px;
+        }
+
+        .dealer-name {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        /* 日本本部特殊样式 */
+        .japan-hq {
+            background-color: rgb(236, 246, 252);
+            padding: 20px;
+            border-left: 4px solid rgb(0, 105, 148);
+        }
+
+        .japan-section {
+            margin-bottom: 20px;
+        }
+
+        .japan-section h3 {
+            color: rgb(0, 105, 148);
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .japan-address {
+            line-height: 1.8;
+        }
+
+        /* 页脚样式 */
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            /* 手机端样式 */
+            .header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .language-selector {
+                margin-top: 10px;
+            }
+            
+            .nav-menu {
+                flex-direction: column;
+            }
+            
+            .page-header h1 {
+                font-size: 2rem;
+            }
+            
+            .dealer-item {
+                flex-direction: column;
+            }
+            
+            .country {
+                width: 100%;
+                margin-bottom: 5px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            /* 小屏幕手机样式 */
+            .logo {
+                height: 40px;
+            }
+            
+            .nav-menu a {
+                padding: 10px 15px;
+            }
+            
+            .page-header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .region-title {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+    <!-- 网站图标，替换为实际公司logo -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- 顶部栏：公司logo和语言选择 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <!-- 公司商标图片，替换src为实际图片路径 -->
+                <img src="images/logo.png" alt="上海川口机械有限公司" class="logo">
+            </div>
+            <div class="language-selector">
+                <select id="language-select" onchange="changeLanguage()">
+                    <option value="zh" selected>简体中文</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- 导航菜单 -->
+    <nav class="navigation">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index.html">主页</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="km-a5s.html">KM-A5S</a></li>
+                <li><a href="kme-5a.html">KME-5A</a></li>
+                <li><a href="dealers.html" class="active">全球经销商</a></li>
+                <li><a href="http://www.kawaguchi.co.jp/" target="_blank">川口·日本</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 经销商内容 -->
+    <main class="dealers-content">
+        <div class="container">
+            <!-- 页面标题 -->
+            <section class="page-header">
+                <h1>全球经销商网络</h1>
+                <p>上海川口机械有限公司在全球范围内建立了完善的销售和服务网络，为各地客户提供优质的产品和服务</p>
+            </section>
+            
+            <!-- 亚洲地区 -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🌏</span>
+                    <h2 class="region-title">亚洲地区</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">中国大陆：</div>
+                        <div class="dealer-name">上海畋元贸易有限公司</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">香港地区：</div>
+                        <div class="dealer-name">LEADER MACHINERY LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">台湾地区：</div>
+                        <div class="dealer-name">ARICO TRECHNOLOGY CO., LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">韩国：</div>
+                        <div class="dealer-name">SUNGJI CORPORATION</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">菲律宾：</div>
+                        <div class="dealer-name">MAXON TRADING CORPORATION</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">印尼：</div>
+                        <div class="dealer-name">PT KARYATARUNA PERKASA</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">新加坡：</div>
+                        <div class="dealer-name">CHESO MACHINERY PTE LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">马来西亚：</div>
+                        <div class="dealer-name">M.M.MACHINERY AND AUTO-PART SDN BHD</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">泰国：</div>
+                        <div class="dealer-name">BPG PRECISION CO., LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">泰国：</div>
+                        <div class="dealer-name">SUNRYO ENGINEERING CO., LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">越南：</div>
+                        <div class="dealer-name">KHOI VIET CO., LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">孟加拉：</div>
+                        <div class="dealer-name">PACIEIC NETWORK-1 LTD.</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 北美地区 -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🌎</span>
+                    <h2 class="region-title">北美地区</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">加拿大：</div>
+                        <div class="dealer-name">ANPLAST INC</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">美国：</div>
+                        <div class="dealer-name">WELL-ROCK MACHINERY SERVICE LLC</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 中东地区 -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🏜️</span>
+                    <h2 class="region-title">中东地区</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">以色列：</div>
+                        <div class="dealer-name">HOR-TAL MARKETIN GPRODUCTION & SERVICES CO., LTD.</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 欧洲地区 -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🏛️</span>
+                    <h2 class="region-title">欧洲地区</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">英国：</div>
+                        <div class="dealer-name">SPITEIRE MACHINE DEVELOPMENTS</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 大洋洲地区 -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🐨</span>
+                    <h2 class="region-title">大洋洲地区</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">澳大利亚：</div>
+                        <div class="dealer-name">DAKLOONG DEVELOPMENT LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">新西兰：</div>
+                        <div class="dealer-name">BLISS & LEELS (NZ) LTD.</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 非洲地区 -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🦁</span>
+                    <h2 class="region-title">非洲地区</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">南非：</div>
+                        <div class="dealer-name">CONTRACTOOLS C.C. T/A MOULDBASESA</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 日本本部 -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🗾</span>
+                    <h2 class="region-title">日本本部</h2>
+                </div>
+                <div class="dealer-list japan-hq">
+                    <div class="japan-section">
+                        <h3>本社所在地</h3>
+                        <div class="japan-address">
+                            <p>〒424-0037</p>
+                            <p>静岡県静岡市清水区袖師町895-2</p>
+                            <p>TEL: 054-365-1331</p>
+                            <p>FAX: 054-367-0497</p>
+                            <p><a href="http://www.kawaguchi.co.jp">www.kawaguchi.co.jp</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="japan-section">
+                        <h3>工場所在地</h3>
+                        <div class="japan-address">
+                            <p>&lt;工場、ショールーム、部品センター&gt;</p>
+                            <p>〒437-1431</p>
+                            <p>静岡県掛川市上土方落合536</p>
+                            <p>TEL: 0537-74-3111</p>
+                            <p>FAX: 0537-74-2873</p>
+                        </div>
+                    </div>
+                    
+                    <div class="japan-section">
+                        <h3>国内拠点</h3>
+                        <div class="dealer-list">
+                            <div class="dealer-item">
+                                <div class="country">足利営業所：</div>
+                                <div class="dealer-name">0284-73-0951</div>
+                            </div>
+                            <div class="dealer-item">
+                                <div class="country">潮来営業所：</div>
+                                <div class="dealer-name">0299-67-5874</div>
+                            </div>
+                            <div class="dealer-item">
+                                <div class="country">関東営業所：</div>
+                                <div class="dealer-name">045-943-0005</div>
+                            </div>
+                            <div class="dealer-item">
+                                <div class="country">静岡営業所：</div>
+                                <div class="dealer-name">054-365-3563</div>
+                            </div>
+                            <div class="dealer-item">
+                                <div class="country">名古屋営業所：</div>
+                                <div class="dealer-name">0586-71-9511</div>
+                            </div>
+                            <div class="dealer-item">
+                                <div class="country">大阪営業所：</div>
+                                <div class="dealer-name">06-6746-9051</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>Copyright © 2025 Shanghai Kawaguchi Machinery Co., Ltd. 保留所有权利。</p>
+        </div>
+    </footer>
+
+    <script>
+        // 语言切换功能
+        function changeLanguage() {
+            const select = document.getElementById('language-select');
+            const selectedLanguage = select.value;
+            
+            if (selectedLanguage === 'en') {
+                window.location.href = 'dealers_en.html';
+            }
+            // 中文已经是当前页面，无需跳转
+        }
+    </script>
+</body>
+</html>

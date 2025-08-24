@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="上海川口机械有限公司 - 专业生产注塑成形机及配件">
+    <title>关于我们 - 上海川口机械有限公司</title>
+    <style>
+        /* 基础样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* 顶部栏样式 */
+        .header {
+            background-color: rgb(0, 105, 148); /* 海蓝色 */
+            padding: 15px 0;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            height: 50px;
+            /* 根据实际logo调整尺寸 */
+        }
+
+        .language-selector select {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        /* 导航菜单样式 */
+        .navigation {
+            background-color: #f8f8f8;
+            border-bottom: 2px solid rgb(0, 105, 148);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin: 0;
+        }
+
+        .nav-menu a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            background-color: rgb(0, 105, 148);
+            color: white;
+        }
+
+        /* 关于我们内容样式 */
+        .about-content {
+            padding: 40px 0;
+        }
+
+        .banner {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .banner h2 {
+            color: rgb(0, 105, 148);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid rgb(255, 152, 0);
+        }
+
+        .banner h3 {
+            color: rgb(0, 105, 148);
+            margin: 15px 0 10px;
+        }
+
+        /* 三列表格样式 */
+        .three-column-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        .three-column-table th,
+        .three-column-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        .three-column-table th {
+            background-color: rgb(0, 105, 148);
+            color: white;
+            width: 20%;
+        }
+
+        .three-column-table td {
+            width: 40%;
+        }
+
+        .three-column-table .photo-cell {
+            width: 40%;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .three-column-table .company-photo {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .three-column-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* 经营理念特殊样式 */
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+            margin: 20px 0;
+        }
+
+        .founder-image {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .philosophy-text {
+            padding: 15px;
+            background-color: rgb(236, 246, 252);
+            border-left: 4px solid rgb(0, 105, 148);
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        .philosophy-text p {
+            margin-bottom: 15px;
+        }
+
+        /* 产品历史图片展示 */
+        .history-showcase {
+            margin-top: 30px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .history-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .history-showcase:hover .history-image {
+            transform: scale(1.03);
+        }
+
+        .history-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 105, 148, 0.8);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        /* 页脚样式 */
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            /* 手机端样式 */
+            .header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .language-selector {
+                margin-top: 10px;
+            }
+            
+            .nav-menu {
+                flex-direction: column;
+            }
+            
+            .three-column-table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            .three-column-table .photo-cell {
+                display: none; /* 在移动设备上隐藏照片列 */
+            }
+            
+            .three-column-table th,
+            .three-column-table td {
+                width: 100%;
+                display: block;
+            }
+            
+            .banner {
+                padding: 15px;
+            }
+            
+            .philosophy-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .history-caption {
+                font-size: 0.9rem;
+                padding: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            /* 小屏幕手机样式 */
+            .logo {
+                height: 40px;
+            }
+            
+            .nav-menu a {
+                padding: 10px 15px;
+            }
+        }
+    </style>
+    <!-- 网站图标，替换为实际公司logo -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- 顶部栏：公司logo和语言选择 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <!-- 公司商标图片，替换src为实际图片路径 -->
+                <img src="images/logo.png" alt="上海川口机械有限公司" class="logo">
+            </div>
+            <div class="language-selector">
+                <select id="language-select" onchange="changeLanguage()">
+                    <option value="zh" selected>简体中文</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- 导航菜单 -->
+    <nav class="navigation">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index.html">主页</a></li>
+                <li><a href="about.html" class="active">关于我们</a></li>
+                <li><a href="km-a5s.html">KM-A5S</a></li>
+                <li><a href="kme-5a.html">KME-5A</a></li>
+                <li><a href="dealers.html">全球经销商</a></li>
+                <li><a href="http://www.kawaguchi.co.jp/" target="_blank">川口·日本</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 关于我们内容 -->
+    <main class="about-content">
+        <div class="container">
+            <!-- 公司简介 -->
+            <section class="banner">
+                <h2>公司简介</h2>
+                <table class="three-column-table">
+                    <tr>
+                        <th>公司名</th>
+                        <td>上海川口机械有限公司</td>
+                        <td rowspan="5" class="photo-cell">
+                            <!-- 公司照片，替换src为实际照片路径 -->
+                            <img src="images/company-photo.jpg" alt="上海川口机械有限公司" class="company-photo">
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>公司地址</th>
+                        <td>〒: 201711<br>上海市青浦区外青松公路3759号3幢1层103室<br>TEL: +86 021 39821488</td>
+                    </tr>
+                    <tr>
+                        <th>建立时间</th>
+                        <td>2004年4月15日</td>
+                    </tr>
+                    <tr>
+                        <th>注册资金</th>
+                        <td>217.5万美元</td>
+                    </tr>
+                    <tr>
+                        <th>管理层</th>
+                        <td>
+                            董事长：川口豪康<br>
+                            总经理：龍 海毅<br>
+                            副总经理：川口正训
+                        </td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- 公司大事件 -->
+            <section class="banner">
+                <h2>公司大事件</h2>
+                <table class="three-column-table">
+                    <tr>
+                        <th>2024年5月</th>
+                        <td colspan="2">KM-A5和KME-5A系列注塑机发布</td>
+                    </tr>
+                    <tr>
+                        <th>2020年6月</th>
+                        <td colspan="2">双色机 KD系列发布</td>
+                    </tr>
+                    <tr>
+                        <th>2019年5月</th>
+                        <td colspan="2">KG/KZ 系列发布</td>
+                    </tr>
+                    <tr>
+                        <th>2015年6月</th>
+                        <td colspan="2">KMB5/KMA5SLH系列发布</td>
+                    </tr>
+                    <tr>
+                        <th>2013年7月</th>
+                        <td colspan="2">KME 系列研发布</td>
+                    </tr>
+                    <tr>
+                        <th>2010年12月</th>
+                        <td colspan="2">宁波川口机械有限公司成立</td>
+                    </tr>
+                    <tr>
+                        <th>2010年7月</th>
+                        <td colspan="2">川口机械（荆州）有限公司成立</td>
+                    </tr>
+                    <tr>
+                        <th>2009年7月</th>
+                        <td colspan="2">开发出KMA3-S 和 KMB3-S 系列注塑成形机</td>
+                    </tr>
+                    <tr>
+                        <th>2009年5月</th>
+                        <td colspan="2">开发出KMA3 和 KMB3 系列注塑成形机</td>
+                    </tr>
+                    <tr>
+                        <th>2009年4月</th>
+                        <td colspan="2">获得ISO14001:2004环境体系认证</td>
+                    </tr>
+                    <tr>
+                        <th>2009年3月</th>
+                        <td colspan="2">SVH系统研制成功</td>
+                    </tr>
+                    <tr>
+                        <th>2008年12月</th>
+                        <td colspan="2">开发出KXI 系列注塑成形机</td>
+                    </tr>
+                    <tr>
+                        <th>2008年10月</th>
+                        <td colspan="2">AVH 系统研制成功</td>
+                    </tr>
+                    <tr>
+                        <th>2008年9月</th>
+                        <td colspan="2">上海川口机械有限公司广东分公司成立</td>
+                    </tr>
+                    <tr>
+                        <th>2008年8月</th>
+                        <td colspan="2">在中国市场进行直接销售</td>
+                    </tr>
+                    <tr>
+                        <th>2008年3月</th>
+                        <td colspan="2">获得ISO9001:2000质量体系认证</td>
+                    </tr>
+                    <tr>
+                        <th>2007年12月</th>
+                        <td colspan="2">设备产量达到600台</td>
+                    </tr>
+                    <tr>
+                        <th>2004年4月</th>
+                        <td colspan="2">上海川口机械有限公司成立</td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- 经营理念 -->
+            <section class="banner">
+                <h2>经营理念</h2>
+                <div class="philosophy-grid">
+                    <div class="founder-column">
+                        <!-- 创始人图片，替换src为实际图片路径 -->
+                        <img src="images/founder.jpg" alt="川口机械创始人 川口康二先生" class="founder-image">
+                    </div>
+                    <div class="philosophy-column">
+                        <div class="philosophy-text">
+                            <p>"德不孤" 出自中国古代伟大思想家孔子。这句话的意思是：品德高尚的人是不会孤独的，一定会有志同道合的人们来相助。</p>
+                            <p>这句出自中国古代的名言被川口已故的创始人川口康二先生花费了毕生的精力去追求与实践，并以之为座右铭。作为川口立足于社会的经营理念，在今天也同样被我们作为创业精髓而继承了下来。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 产品历史 -->
+            <section class="banner">
+                <h2>产品历史</h2>
+                <p>川口自1944年成立以来，不断推出创新产品，引领注塑机行业技术发展。以下是我们的产品发展历程：</p>
+                
+                <!-- 产品历史图片展示区域 -->
+                <div class="history-showcase">
+                    <img src="images/product-history.jpg" alt="川口机械产品发展历程" class="history-image">
+                    <div class="history-caption">川口机械产品发展历程（1944-2025）</div>
+                </div>
+                
+                <div style="margin-top: 20px;">
+                    <p>从最初的KY-5系列到最新的KM-A5S和KME-5A系列，我们始终致力于技术创新和品质提升。每一代产品都凝聚了川口工程师的智慧和心血，为全球客户提供高效、可靠的注塑解决方案。</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>Copyright © 2025 Shanghai Kawaguchi Machinery Co., Ltd. 保留所有权利。</p>
+        </div>
+    </footer>
+
+    <script>
+        // 语言切换功能
+        function changeLanguage() {
+            const select = document.getElementById('language-select');
+            const selectedLanguage = select.value;
+            
+            if (selectedLanguage === 'en') {
+                window.location.href = 'about_en.html';
+            }
+            // 中文已经是当前页面，无需跳转
+        }
+    </script>
+</body>
+</html>

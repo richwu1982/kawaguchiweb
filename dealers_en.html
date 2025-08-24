@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Global Dealers Network - Shanghai Kawaguchi Machinery Co., Ltd.">
+    <!-- hreflang tags for multilingual SEO -->
+    <link rel="alternate" hreflang="zh" href="https://www.example.com/dealers.html" />
+    <link rel="alternate" hreflang="en" href="https://www.example.com/dealers_en.html" />
+    <title>Global Dealers Network - Shanghai Kawaguchi Machinery Co., Ltd.</title>
+    <style>
+        /* Base style reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header styles */
+        .header {
+            background-color: rgb(0, 105, 148); /* Ocean blue */
+            padding: 15px 0;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            height: 50px;
+            /* Adjust size according to actual logo */
+        }
+
+        .language-selector select {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        /* Navigation menu styles */
+        .navigation {
+            background-color: #f8f8f8;
+            border-bottom: 2px solid rgb(0, 105, 148);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin: 0;
+        }
+
+        .nav-menu a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            background-color: rgb(0, 105, 148);
+            color: white;
+        }
+
+        /* Dealers content styles */
+        .dealers-content {
+            padding: 40px 0;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 40px;
+    }
+
+        .page-header h1 {
+            color: rgb(0, 105, 148);
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .page-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* World map area */
+        .world-map {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .world-map img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .map-caption {
+            margin-top: 15px;
+            font-style: italic;
+            color: #666;
+        }
+
+        /* Dealers region styles */
+        .region-section {
+            margin-bottom: 40px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .region-header {
+            background-color: rgb(0, 105, 148);
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .region-icon {
+            font-size: 1.5rem;
+            margin-right: 10px;
+        }
+
+        .region-title {
+            font-size: 1.5rem;
+        }
+
+        .dealer-list {
+            padding: 20px;
+        }
+
+        .dealer-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .dealer-item:last-child {
+            border-bottom: none;
+        }
+
+        .country {
+            font-weight: bold;
+            color: rgb(0, 105, 148);
+            width: 150px;
+        }
+
+        .dealer-name {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        /* Japan HQ special style */
+        .japan-hq {
+            background-color: rgb(236, 246, 252);
+            padding: 20px;
+            border-left: 4px solid rgb(0, 105, 148);
+        }
+
+        .japan-section {
+            margin-bottom: 20px;
+        }
+
+        .japan-section h3 {
+            color: rgb(0, 105, 148);
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .japan-address {
+            line-height: 1.8;
+        }
+
+        /* Footer styles */
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            /* Mobile styles */
+            .header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .language-selector {
+                margin-top: 10px;
+            }
+            
+            .nav-menu {
+                flex-direction: column;
+            }
+            
+            .page-header h1 {
+                font-size: 2rem;
+            }
+            
+            .dealer-item {
+                flex-direction: column;
+            }
+            
+            .country {
+                width: 100%;
+                margin-bottom: 5px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            /* Small screen mobile styles */
+            .logo {
+                height: 40px;
+            }
+            
+            .nav-menu a {
+                padding: 10px 15px;
+            }
+            
+            .page-header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .region-title {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+    <!-- Website favicon, replace with actual company logo -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Top bar: company logo and language selector -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <!-- Company logo image, replace src with actual image path -->
+                <img src="images/logo.png" alt="Shanghai Kawaguchi Machinery Co., Ltd." class="logo">
+            </div>
+            <div class="language-selector">
+                <select id="language-select" onchange="changeLanguage()">
+                    <option value="zh">简体中文</option>
+                    <option value="en" selected>English</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation menu -->
+    <nav class="navigation">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index_en.html">Home</a></li>
+                <li><a href="about_en.html">About Us</a></li>
+                <li><a href="km-a5s_en.html">KM-A5S</a></li>
+                <li><a href="kme-5a_en.html">KME-5A</a></li>
+                <li><a href="dealers_en.html" class="active">Global Dealers</a></li>
+                <li><a href="http://www.kawaguchi.co.jp/" target="_blank">Kawaguchi Japan</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dealers content -->
+    <main class="dealers-content">
+        <div class="container">
+            <!-- Page title -->
+            <section class="page-header">
+                <h1>Global Dealers Network</h1>
+                <p>Shanghai Kawaguchi Machinery Co., Ltd. has established a comprehensive sales and service network worldwide to provide quality products and services to customers globally.</p>
+            </section>            
+
+            <!-- ASIA Region -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🌏</span>
+                    <h2 class="region-title">ASIA</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">CHINA MAINLAND:</div>
+                        <div class="dealer-name">SHANGHAI TIANYUAN TRADING CO., LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">HONG KONG:</div>
+                        <div class="dealer-name">LEADERMACHINERYITD</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">TAIWAN:</div>
+                        <div class="dealer-name">ARICO TRECHNOLOGY CO., LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">KOREA:</div>
+                        <div class="dealer-name">SUNGJI CORPORATION</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">PHILIPPINES:</div>
+                        <div class="dealer-name">MAXON TRADING CORPORATION</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">INDONESIA:</div>
+                        <div class="dealer-name">PT KARYATARUNA PERKASA</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">SINGAPORE:</div>
+                        <div class="dealer-name">CHESO MACHINERY PTE LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">MALAYSIA:</div>
+                        <div class="dealer-name">M.M.MACHINERY AND AUTO-PART SDN BHD</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">THAILAND:</div>
+                        <div class="dealer-name">BPG PRECISION CO., LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">THAILAND:</div>
+                        <div class="dealer-name">SUNRYO ENGINEERING CO., LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">VIETNAM:</div>
+                        <div class="dealer-name">KHOI VIET CO., LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">BANGLADESH:</div>
+                        <div class="dealer-name">PACIEIC NETWORK-1 LTD.</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- NORTH AMERICA Region -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🌎</span>
+                    <h2 class="region-title">NORTH AMERICA</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">CANADA:</div>
+                        <div class="dealer-name">ANPLAST INC</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">USA:</div>
+                        <div class="dealer-name">WELL-ROCK MACHINERY SERVICE LLC</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MIDDLE EAST Region -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🏜️</span>
+                    <h2 class="region-title">MIDDLE EAST</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">ISRAEL:</div>
+                        <div class="dealer-name">HOR-TAL MARKETIN GPRODUCTION & SERVICES CO., LTD.</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EUROPE Region -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🏛️</span>
+                    <h2 class="region-title">EUROPE</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">U.K.:</div>
+                        <div class="dealer-name">SPITEIRE MACHINE DEVELOPMENTS</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OCEANIA Region -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🐨</span>
+                    <h2 class="region-title">OCEANIA</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">AUSTRALIA:</div>
+                        <div class="dealer-name">DAKLOONG DEVELOPMENT LTD.</div>
+                    </div>
+                    <div class="dealer-item">
+                        <div class="country">NEW ZEALAND:</div>
+                        <div class="dealer-name">BLISS & LEELS (NZ) LTD.</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- AFRICA Region -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🦁</span>
+                    <h2 class="region-title">AFRICA</h2>
+                </div>
+                <div class="dealer-list">
+                    <div class="dealer-item">
+                        <div class="country">SOUTH AFRICA:</div>
+                        <div class="dealer-name">CONTRACTOOLS C.C. T/A MOULDBASESA</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- JAPAN HEADQUARTERS -->
+            <section class="region-section">
+                <div class="region-header">
+                    <span class="region-icon">🗾</span>
+                    <h2 class="region-title">JAPAN HEADQUARTERS</h2>
+                </div>
+                <div class="dealer-list japan-hq">
+                    <div class="japan-section">
+                        <h3>Head office</h3>
+                        <div class="japan-address">
+                            <p>895-2 Sodeshi-cho, Shimizu-Ku, Shizuoka-City, Shizuoka Pref.,</p>
+                            <p>424-0037 Japan</p>
+                            <p>TEL: +81-54-365-1352</p>
+                            <p>FAX: +81-54-367-8563</p>
+                            <p><a href="http://www.kawaguchi.co.jp">www.kawaguchi.co.jp</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="japan-section">
+                        <h3>Factories</h3>
+                        <div class="japan-address">
+                            <p>536, Kamihijikata-Ochiai, Kakegawa-City, Shizuoka Pref.,</p>
+                            <p>437-1431 Japan</p>
+                            <p>TEL: +81-537-74-3111</p>
+                            <p>FAX: +81-537-74-2873</p>
+                        </div>
+                    </div>
+                    
+                    <div class="japan-section">
+                        <h3>Domestic Sales offices</h3>
+                        <div class="dealer-list">
+                            <div class="dealer-item">
+                                <div class="country">Ashikaga:</div>
+                                <div class="dealer-name">0284-73-0951</div>
+                            </div>
+                            <div class="dealer-item">
+                                <div class="country">Itako:</div>
+                                <div class="dealer-name">0299-67-5874</div>
+                            </div>
+                            <div class="dealer-item">
+                                <div class="country">Kanto:</div>
+                                <div class="dealer-name">045-943-0005</div>
+                            </div>
+                            <div class="dealer-item">
+                                <div class="country">Shizuoka:</div>
+                                <div class="dealer-name">054-365-3563</div>
+                            </div>
+                            <div class="dealer-item">
+                                <div class="country">Nagoya:</div>
+                                <div class="dealer-name">0586-71-9511</div>
+                            </div>
+                            <div class="dealer-item">
+                                <div class="country">Osaka:</div>
+                                <div class="dealer-name">06-6746-9051</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Copyright © 2025 Shanghai Kawaguchi Machinery Co., Ltd. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Language switching function
+        function changeLanguage() {
+            const select = document.getElementById('language-select');
+            const selectedLanguage = select.value;
+            
+            if (selectedLanguage === 'zh') {
+                window.location.href = 'dealers.html';
+            }
+            // English is already the current page, no need to redirect
+        }
+    </script>
+</body>
+</html>

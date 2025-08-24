@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Shanghai Kawaguchi Machinery Co., Ltd. - Professional manufacturer of injection molding machines">
+    <title>About Us - Shanghai Kawaguchi Machinery Co., Ltd.</title>
+    <style>
+        /* Base style reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header styles */
+        .header {
+            background-color: rgb(0, 105, 148); /* Ocean blue */
+            padding: 15px 0;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            height: 50px;
+            /* Adjust size according to actual logo */
+        }
+
+        .language-selector select {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        /* Navigation menu styles */
+        .navigation {
+            background-color: #f8f8f8;
+            border-bottom: 2px solid rgb(0, 105, 148);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin: 0;
+        }
+
+        .nav-menu a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            background-color: rgb(0, 105, 148);
+            color: white;
+        }
+
+        /* About content styles */
+        .about-content {
+            padding: 40px 0;
+        }
+
+        .banner {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .banner h2 {
+            color: rgb(0, 105, 148);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid rgb(255, 152, 0);
+        }
+
+        .banner h3 {
+            color: rgb(0, 105, 148);
+            margin: 15px 0 10px;
+        }
+
+        /* Three-column table styles */
+        .three-column-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        .three-column-table th,
+        .three-column-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        .three-column-table th {
+            background-color: rgb(0, 105, 148);
+            color: white;
+            width: 20%;
+        }
+
+        .three-column-table td {
+            width: 40%;
+        }
+
+        .three-column-table .photo-cell {
+            width: 40%;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .three-column-table .company-photo {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .three-column-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* Business philosophy special style */
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+            margin: 20px 0;
+        }
+
+        .founder-image {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .philosophy-text {
+            padding: 20px;
+            background-color: rgb(236, 246, 252);
+            border-left: 4px solid rgb(0, 105, 148);
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        .philosophy-text p {
+            margin-bottom: 15px;
+        }
+
+        /* Product history showcase */
+        .history-showcase {
+            margin-top: 30px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .history-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .history-showcase:hover .history-image {
+            transform: scale(1.03);
+        }
+
+        .history-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 105, 148, 0.8);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        /* Footer styles */
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            /* Mobile styles */
+            .header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .language-selector {
+                margin-top: 10px;
+            }
+            
+            .nav-menu {
+                flex-direction: column;
+            }
+            
+            .three-column-table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            .three-column-table .photo-cell {
+                display: none; /* Hide photo column on mobile devices */
+            }
+            
+            .three-column-table th,
+            .three-column-table td {
+                width: 100%;
+                display: block;
+            }
+            
+            .banner {
+                padding: 15px;
+            }
+            
+            .philosophy-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .history-caption {
+                font-size: 0.9rem;
+                padding: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            /* Small screen mobile styles */
+            .logo {
+                height: 40px;
+            }
+            
+            .nav-menu a {
+                padding: 10px 15px;
+            }
+        }
+    </style>
+    <!-- Website favicon, replace with actual company logo -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Top bar: company logo and language selector -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <!-- Company logo image, replace src with actual image path -->
+                <img src="images/logo.png" alt="Shanghai Kawaguchi Machinery Co., Ltd." class="logo">
+            </div>
+            <div class="language-selector">
+                <select id="language-select" onchange="changeLanguage()">
+                    <option value="zh">简体中文</option>
+                    <option value="en" selected>English</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation menu -->
+    <nav class="navigation">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index_en.html">Home</a></li>
+                <li><a href="about_en.html" class="active">About Us</a></li>
+                <li><a href="km-a5s_en.html">KM-A5S</a></li>
+                <li><a href="kme-5a_en.html">KME-5A</a></li>
+                <li><a href="dealers_en.html">Global Dealers</a></li>
+                <li><a href="http://www.kawaguchi.co.jp/" target="_blank">Kawaguchi Japan</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- About us content -->
+    <main class="about-content">
+        <div class="container">
+            <!-- Company profile -->
+            <section class="banner">
+                <h2>Company Profile</h2>
+                <table class="three-column-table">
+                    <tr>
+                        <th>Company Name</th>
+                        <td>Shanghai Kawaguchi Machinery Co., Ltd.</td>
+                        <td rowspan="5" class="photo-cell">
+                            <!-- Company photo, replace src with actual photo path -->
+                            <img src="images/company-photo.jpg" alt="Shanghai Kawaguchi Machinery" class="company-photo">
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Company Address</th>
+                        <td>〒: 201711<br>Room 103, 1st Floor, Building 3, No. 3759 Wai Qingsong Road, Qingpu District, Shanghai<br>TEL: +86 021 39821488</td>
+                    </tr>
+                    <tr>
+                        <th>Established</th>
+                        <td>April 15, 2004</td>
+                    </tr>
+                    <tr>
+                        <th>Registered Capital</th>
+                        <td>2.175 Million USD</td>
+                    </tr>
+                    <tr>
+                        <th>Management</th>
+                        <td>
+                            Chairman: Kawaguchi Goko<br>
+                            General Manager: Kaiki Ryu<br>
+                            Deputy General Manager: Kawaguchi Masanori
+                        </td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- Company milestones -->
+            <section class="banner">
+                <h2>Company Milestones</h2>
+                <table class="three-column-table">
+                    <tr>
+                        <th>May 2024</th>
+                        <td colspan="2">Launch of KM-A5 and KME-5A series injection molding machines</td>
+                    </tr>
+                    <tr>
+                        <th>June 2020</th>
+                        <td colspan="2">Launch of KD series two-color machines</td>
+                    </tr>
+                    <tr>
+                        <th>May 2019</th>
+                        <td colspan="2">Launch of KG/KZ series</td>
+                    </tr>
+                    <tr>
+                        <th>June 2015</th>
+                        <td colspan="2">Launch of KMB5/KMA5SLH series</td>
+                    </tr>
+                    <tr>
+                        <th>July 2013</th>
+                        <td colspan="2">Development of KME series</td>
+                    </tr>
+                    <tr>
+                        <th>December 2010</th>
+                        <td colspan="2">Establishment of Ningbo Kawaguchi Machinery Co., Ltd.</td>
+                    </tr>
+                    <tr>
+                        <th>July 2010</th>
+                        <td colspan="2">Establishment of Kawaguchi Machinery (Jingzhou) Co., Ltd.</td>
+                    </tr>
+                    <tr>
+                        <th>July 2009</th>
+                        <td colspan="2">Development of KMA3-S and KMB3-S series injection molding machines</td>
+                    </tr>
+                    <tr>
+                        <th>May 2009</th>
+                        <td colspan="2">Development of KMA3 and KMB3 series injection molding machines</td>
+                    </tr>
+                    <tr>
+                        <th>April 2009</th>
+                        <td colspan="2">Obtained ISO14001:2004 environmental management system certification</td>
+                    </tr>
+                    <tr>
+                        <th>March 2009</th>
+                        <td colspan="2">Successful development of SVH system</td>
+                    </tr>
+                    <tr>
+                        <th>December 2008</th>
+                        <td colspan="2">Development of KXI series injection molding machines</td>
+                    </tr>
+                    <tr>
+                        <th>October 2008</th>
+                        <td colspan="2">Successful development of AVH system</td>
+                    </tr>
+                    <tr>
+                        <th>September 2008</th>
+                        <td colspan="2">Establishment of Shanghai Kawaguchi Machinery Guangdong Branch</td>
+                    </tr>
+                    <tr>
+                        <th>August 2008</th>
+                        <td colspan="2">Started direct sales in Chinese market</td>
+                    </tr>
+                    <tr>
+                        <th>March 2008</th>
+                        <td colspan="2">Obtained ISO9001:2000 quality management system certification</td>
+                    </tr>
+                    <tr>
+                        <th>December 2007</th>
+                        <td colspan="2">Annual production reached 600 units</td>
+                    </tr>
+                    <tr>
+                        <th>April 2004</th>
+                        <td colspan="2">Establishment of Shanghai Kawaguchi Machinery Co., Ltd.</td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- Business philosophy -->
+            <section class="banner">
+                <h2>Business Philosophy</h2>
+                <div class="philosophy-grid">
+                    <div class="founder-column">
+                        <!-- Founder image, replace src with actual image path -->
+                        <img src="images/founder.jpg" alt="Kawaguchi Machinery Founder Koji Kawaguchi" class="founder-image">
+                    </div>
+                    <div class="philosophy-column">
+                        <div class="philosophy-text">
+                            <p>"Virtue is never left to stand alone. He who practices it will have neighbors." This quote comes from Confucius, the great ancient Chinese thinker. It means that a person of high moral character will never be isolated; there will always be like-minded people to support him.</p>
+                            <p>This ancient Chinese quote was pursued and practiced throughout the life of Kawaguchi's late founder, Mr. Koji Kawaguchi, and became his motto. As Kawaguchi's business philosophy for establishing itself in society, it is still inherited by us today as the essence of entrepreneurship.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Product history -->
+            <section class="banner">
+                <h2>Product History</h2>
+                <p>Since its establishment in 1944, Kawaguchi has continuously introduced innovative products, leading the technological development of the injection molding machine industry. Below is our product development journey:</p>
+                
+                <!-- Product history image showcase -->
+                <div class="history-showcase">
+                    <img src="images/product-history.jpg" alt="Kawaguchi Machinery Product Development Timeline" class="history-image">
+                    <div class="history-caption">Kawaguchi Machinery Product Development Timeline (1944-2025)</div>
+                </div>
+                
+                <div style="margin-top: 20px;">
+                    <p>From the initial KY-5 series to the latest KM-A5S and KME-5A series, we have always been committed to technological innovation and quality improvement. Each generation of products embodies the wisdom and dedication of Kawaguchi engineers, providing efficient and reliable injection molding solutions for global customers.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Copyright © 2025 Shanghai Kawaguchi Machinery Co., Ltd. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Language switching function
+        function changeLanguage() {
+            const select = document.getElementById('language-select');
+            const selectedLanguage = select.value;
+            
+            if (selectedLanguage === 'zh') {
+                window.location.href = 'about.html';
+            }
+            // English is already the current page, no need to redirect
+        }
+    </script>
+</body>
+</html>

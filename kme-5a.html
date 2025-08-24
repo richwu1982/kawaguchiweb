@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KME-5A注塑成形机 - 上海川口机械有限公司">
+    <!-- hreflang标签用于多语言SEO -->
+    <link rel="alternate" hreflang="zh" href="https://www.example.com/kme-5a.html" />
+    <link rel="alternate" hreflang="en" href="https://www.example.com/kme-5a_en.html" />
+    <title>KME-5A注塑成形机 - 上海川口机械有限公司</title>
+    <style>
+        /* 基础样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* 顶部栏样式 */
+        .header {
+            background-color: rgb(0, 105, 148); /* 海蓝色 */
+            padding: 15px 0;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            height: 50px;
+            /* 根据实际logo调整尺寸 */
+        }
+
+        .language-selector select {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        /* 导航菜单样式 */
+        .navigation {
+            background-color: #f8f8f8;
+            border-bottom: 2px solid rgb(0, 105, 148);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin: 0;
+        }
+
+        .nav-menu a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            background-color: rgb(0, 105, 148);
+            color: white;
+        }
+
+        /* 产品内容样式 */
+        .product-content {
+            padding: 40px 0;
+        }
+
+        .product-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .product-header h1 {
+            color: rgb(0, 105, 148);
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .product-header p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* 从上到下的图片展示 */
+        .image-showcase {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .showcase-item {
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .showcase-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .showcase-caption {
+            padding: 15px 20px;
+            background-color: #f9f9f9;
+            text-align: center;
+            font-weight: bold;
+            color: rgb(0, 105, 148);
+        }
+
+        /* 简单规格说明 */
+        .simple-specs {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .simple-specs h2 {
+            color: rgb(0, 105, 148);
+            margin-bottom: 20px;
+            border-bottom: 2px solid rgb(76, 175, 80); /* 绿色强调色 */
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .specs-list {
+            list-style: none;
+            text-align: left;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .specs-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .specs-list li:last-child {
+            border-bottom: none;
+        }
+
+        .spec-name {
+            font-weight: bold;
+            color: rgb(0, 105, 148);
+        }
+
+        /* 页脚样式 */
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            /* 手机端样式 */
+            .header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .language-selector {
+                margin-top: 10px;
+            }
+            
+            .nav-menu {
+                flex-direction: column;
+            }
+            
+            .product-header h1 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            /* 小屏幕手机样式 */
+            .logo {
+                height: 40px;
+            }
+            
+            .nav-menu a {
+                padding: 10px 15px;
+            }
+            
+            .product-header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .showcase-caption {
+                padding: 10px 15px;
+            }
+            
+            .simple-specs {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+    <!-- 网站图标，替换为实际公司logo -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- 顶部栏：公司logo和语言选择 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <!-- 公司商标图片，替换src为实际图片路径 -->
+                <img src="images/logo.png" alt="上海川口机械有限公司" class="logo">
+            </div>
+            <div class="language-selector">
+                <select id="language-select" onchange="changeLanguage()">
+                    <option value="zh" selected>简体中文</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- 导航菜单 -->
+    <nav class="navigation">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index.html">主页</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="km-a5s.html">KM-A5S</a></li>
+                <li><a href="kme-5a.html" class="active">KME-5A</a></li>
+                <li><a href="dealers.html">全球经销商</a></li>
+                <li><a href="http://www.kawaguchi.co.jp/" target="_blank">川口·日本</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 产品内容 -->
+    <main class="product-content">
+        <div class="container">
+            <!-- 产品标题和简介 -->
+            <section class="product-header">
+                <h1>KME-5A系列全电动注塑成形机</h1>
+                <p>高性能、高精度的电动注塑解决方案，满足高端生产需求</p>
+            </section>
+
+            <!-- 从上到下的图片展示 -->
+            <section class="image-showcase">
+                <div class="showcase-item">
+                    <img src="images/kme-5a-01.jpg" alt="KME-5A全电动注塑机整体外观" class="showcase-image">
+                    <div class="showcase-caption"> </div>
+                </div>
+                
+                <div class="showcase-item">
+                    <img src="images/kme-5a-02.jpg" alt="KME-5A全电动注塑机直驱系统" class="showcase-image">
+                    <div class="showcase-caption">以直接驱动结构为核心所设计的射出装置，具有真实的高响应、高射出的控制</div>
+                </div>
+                
+                <div class="showcase-item">
+                    <img src="images/kme-5a-03.jpg" alt="KME-5A全电动注塑机锁模单元" class="showcase-image">
+                    <div class="showcase-caption">应力集中动模板，优化动模板的结构，提高有效的锁模面精度</div>
+                </div>
+                
+                <div class="showcase-item">
+                    <img src="images/kme-5a-04.jpg" alt="KME-5A全电动注塑机螺杆" class="showcase-image">
+                    <div class="showcase-caption">多种螺杆型号可供选择，从容应对各种类型塑料</div>
+                </div>                
+                
+            </section>
+            
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>Copyright © 2025 Shanghai Kawaguchi Machinery Co., Ltd. 保留所有权利。</p>
+        </div>
+    </footer>
+
+    <script>
+        // 语言切换功能
+        function changeLanguage() {
+            const select = document.getElementById('language-select');
+            const selectedLanguage = select.value;
+            
+            if (selectedLanguage === 'en') {
+                window.location.href = 'kme-5a_en.html';
+            }
+            // 中文已经是当前页面，无需跳转
+        }
+    </script>
+</body>
+</html>

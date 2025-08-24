@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="上海川口机械有限公司 - 专业生产注塑成形机及配件">
+    <!-- hreflang标签用于多语言SEO -->
+    <link rel="alternate" hreflang="zh" href="https://www.example.com/index.html" />
+    <link rel="alternate" hreflang="en" href="https://www.example.com/index_en.html" />
+    <title>上海川口机械有限公司 - 专业注塑成形机制造商</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <!-- 网站图标，替换为实际公司logo -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- 顶部栏：公司logo和语言选择 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <!-- 公司商标图片，替换src为实际图片路径 -->
+                <img src="images/logo.png" alt="上海川口机械有限公司" class="logo">
+            </div>
+            <div class="language-selector">
+                <select id="language-select" onchange="changeLanguage()">
+                    <option value="zh" selected>简体中文</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- 导航菜单 -->
+    <nav class="navigation">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">主页</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="km-a5s.html">KM-A5S</a></li>
+                <li><a href="kme-5a.html">KME-5A</a></li>
+                <li><a href="dealers.html">全球经销商</a></li>
+                <li><a href="http://www.kawaguchi.co.jp/" target="_blank">川口·日本</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 主要内容区域 -->
+    <main class="main-content">
+        <!-- 产品幻灯片 -->
+        <section class="slider-section">
+            <div class="container">
+                <div class="slider">
+                    <!-- 幻灯片图片1，替换src为实际产品图片 -->
+					<div class="slide active">
+                        <img src="images/slide01.jpg" alt="大理石花纹注塑技术">
+                    </div>
+					<!-- 幻灯片图片2，替换src为实际产品图片 -->
+                    <div class="slide">
+                        <img src="images/slide02.jpg" alt="KM-A5S注塑成形机">
+                    </div>
+                    <!-- 幻灯片图片3，替换src为实际产品图片 -->
+                    <div class="slide">
+                        <img src="images/slide03.jpg" alt="KME-5A注塑成形机">
+                    </div>
+                    <!-- 幻灯片图片4，替换src为实际产品图片 -->
+                    <div class="slide">
+                        <img src="images/slide04.jpg" alt="注塑机售后">
+                    </div>
+                    <!-- 幻灯片导航按钮 -->
+                    <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                    <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 最新新闻 -->
+        <section class="news-section">
+            <div class="container">
+                <h2>最新新闻</h2>
+                <!-- 新闻条目1，替换为实际新闻内容 -->
+                <div class="news-item">
+                    <h3>2024年5月KM-A5和KME-5A系列注塑机发布</h3>
+                    <p>上海川口机械有限公司最新推出的KM-A5和KME-5A系列注塑机，采用先进技术，提高生产效率...</p>
+                </div>
+                <!-- 新闻条目2，替换为实际新闻内容 -->
+                <div class="news-item">
+                    <h3>2024年3月参加上海国际塑料工业展览会</h3>
+                    <p>公司成功参展2024上海国际塑料工业展览会，展示了最新产品和解决方案，获得广泛关注...</p>
+                </div>
+                <!-- 更多新闻条目 -->
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section class="contact-section">
+            <div class="container">
+                <h2>联系我们</h2>
+                <div class="contact-info">
+                    <p><strong>地址：</strong>上海市青浦区外青松公路3759号3幢1层103室</p>
+                    <p><strong>联系人：</strong>龙先生</p>
+                    <p><strong>手机：</strong>138-XXXX-XXXX</p>
+                    <p><strong>电话：</strong>+86 021 39821488</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>Copyright © 2025 Shanghai Kawaguchi Machinery Co., Ltd. 保留所有权利。</p>
+        </div>
+    </footer>
+
+    <script>
+        // 语言切换功能
+        function changeLanguage() {
+            const select = document.getElementById('language-select');
+            const selectedLanguage = select.value;
+            
+            if (selectedLanguage === 'en') {
+                window.location.href = 'index_en.html';
+            }
+            // 中文已经是当前页面，无需跳转
+        }
+
+        // 幻灯片功能
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        
+        function showSlide(n) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            currentSlide = (n + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+        
+        function changeSlide(n) {
+            showSlide(currentSlide + n);
+        }
+        
+        // 自动播放幻灯片
+        setInterval(() => {
+            changeSlide(1);
+        }, 5000);
+    </script>
+</body>
+</html>

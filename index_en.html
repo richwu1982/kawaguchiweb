@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shanghai Kawaguchi Machinery Co., Ltd. - Professional manufacturer of injection molding machines and accessories">
+    <!-- hreflang tags for multilingual SEO -->
+    <link rel="alternate" hreflang="zh" href="https://www.example.com/index.html" />
+    <link rel="alternate" hreflang="en" href="https://www.example.com/index_en.html" />
+    <title>Shanghai Kawaguchi Machinery Co., Ltd. - Professional Injection Molding Machines</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <!-- Website favicon, replace with actual company logo -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <style>
+        /* Additional styles specific to English version */
+        body {
+            font-family: Arial, sans-serif;
+        }
+        
+        .news-item h3, .contact-info p, .footer p {
+            font-weight: normal;
+        }
+        
+        .slider-btn {
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Top bar: company logo and language selector -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <!-- Company logo image, replace src with actual image path -->
+                <img src="images/logo.png" alt="Shanghai Kawaguchi Machinery Co., Ltd." class="logo">
+            </div>
+            <div class="language-selector">
+                <select id="language-select" onchange="changeLanguage()">
+                    <option value="zh">简体中文</option>
+                    <option value="en" selected>English</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation menu -->
+    <nav class="navigation">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index_en.html" class="active">Home</a></li>
+                <li><a href="about_en.html">About Us</a></li>
+                <li><a href="km-a5s_en.html">KM-A5S</a></li>
+                <li><a href="kme-5a_en.html">KME-5A</a></li>
+                <li><a href="dealers_en.html">Global Dealers</a></li>
+                <li><a href="http://www.kawaguchi.co.jp/" target="_blank">Kawaguchi Japan</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main content area -->
+    <main class="main-content">
+        <!-- Product slideshow -->
+        <section class="slider-section">
+            <div class="container">
+                <div class="slider">
+                    <!-- Slide image 1, replace src with actual product image -->
+					<div class="slide active">
+                        <img src="images/slide01.jpg" alt="Marble Grain Injection Molding Technology">
+                    </div>
+					<!-- Slide image 2, replace src with actual product image -->
+                    <div class="slide">
+                        <img src="images/slide02.jpg" alt="KM-A5S Injection Molding Machine">
+                    </div>
+                    <!-- Slide image 3, replace src with actual product image -->
+                    <div class="slide">
+                        <img src="images/slide03.jpg" alt="KME-5A All-electric Injection Molding Machine">
+                    </div>
+                    <!-- Slide image 4, replace src with actual product image -->
+                    <div class="slide">
+                        <img src="images/slide04.jpg" alt="Injection Machine Accessories">
+                    </div>
+                    <!-- Slide navigation buttons -->
+                    <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                    <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest news -->
+        <section class="news-section">
+            <div class="container">
+                <h2>Latest News</h2>
+                <!-- News item 1, replace with actual news content -->
+                <div class="news-item">
+                    <h3>May 2024: Launch of KM-A5 and KME-5A Series Injection Molding Machines</h3>
+                    <p>Shanghai Kawaguchi Machinery Co., Ltd. has launched the latest KM-A5 and KME-5A series injection molding machines, featuring advanced technology to improve production efficiency...</p>
+                </div>
+                <!-- News item 2, replace with actual news content -->
+                <div class="news-item">
+                    <h3>March 2024: Participation in Shanghai International Plastics Industry Exhibition</h3>
+                    <p>The company successfully exhibited at the 2024 Shanghai International Plastics Industry Exhibition, showcasing the latest products and solutions, attracting widespread attention...</p>
+                </div>
+                <!-- More news items -->
+            </div>
+        </section>
+
+        <!-- Contact information -->
+        <section class="contact-section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <div class="contact-info">
+                    <p><strong>Address:</strong> Room 103, 1st Floor, Building 3, No. 3759 Wai Qingsong Road, Qingpu District, Shanghai</p>
+                    <p><strong>Contact Person:</strong> Mr. Ryu</p>
+                    <p><strong>Mobile:</strong> 138-XXXX-XXXX</p>
+                    <p><strong>Tel:</strong> +86 021 39821488</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Copyright © 2025 Shanghai Kawaguchi Machinery Co., Ltd. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Language switching function
+        function changeLanguage() {
+            const select = document.getElementById('language-select');
+            const selectedLanguage = select.value;
+            
+            if (selectedLanguage === 'zh') {
+                window.location.href = 'index.html';
+            }
+            // English is already the current page, no need to redirect
+        }
+
+        // Slideshow functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        
+        function showSlide(n) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            currentSlide = (n + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+        
+        function changeSlide(n) {
+            showSlide(currentSlide + n);
+        }
+        
+        // Auto-play slideshow
+        setInterval(() => {
+            changeSlide(1);
+        }, 5000);
+    </script>
+</body>
+</html>
